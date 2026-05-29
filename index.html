@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anju Sweets</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff8f0;
+color:#333;
+}
+
+header{
+background:#d62828;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+position:sticky;
+top:0;
+}
+
+header h1{
+font-size:32px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1519864600265-abb23847ef2c?q=80&w=1400&auto=format&fit=crop') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.55);
+padding:40px;
+border-radius:15px;
+color:white;
+max-width:700px;
+}
+
+.hero h2{
+font-size:52px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#ffb703;
+color:black;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:40px;
+color:#d62828;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card h3{
+padding:18px;
+text-align:center;
+font-size:24px;
+}
+
+.about{
+text-align:center;
+font-size:19px;
+line-height:1.8;
+max-width:900px;
+margin:auto;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+font-size:19px;
+margin:12px 0;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero h2{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Anju Sweets</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Sweets</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>Fresh Indian Sweets & Snacks</h2>
+
+<p>Traditional Mithai, Samosa & Snacks Made With Love ❤️</p>
+
+<a href="https://wa.me/919899741746" class="btn">
+Order On WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Our Special Sweets</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?q=80&w=1200&auto=format&fit=crop">
+<h3>Gulab Jamun</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1633945274309-2c16c9682a8b?q=80&w=1200&auto=format&fit=crop">
+<h3>Rasgulla</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605197161474-5e72f9c3f9b7?q=80&w=1200&auto=format&fit=crop">
+<h3>Kaju Katli</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="section about">
+
+<h2 class="section-title">About Us</h2>
+
+<p>
+Anju Sweets is known for delicious Indian sweets,
+fresh samosas and quality snacks made with premium ingredients.
+We serve happiness with every bite and maintain traditional taste
+with modern quality standards.
+</p>
+
+</section>
+
+<section class="section contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>📍 E-254/1, Near Indira Park, Block F, Shastri Nagar, Delhi</p>
+
+<p>📞 098997 41746</p>
+
+<p>💬 WhatsApp Available</p>
+
+<br><br>
+
+<iframe
+src="https://www.google.com/maps?q=Anju+Sweets+Shastri+Nagar+Delhi&output=embed"
+width="100%"
+height="320"
+style="border:0; border-radius:15px;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</section>
+
+<footer>
+
+<p>© 2026 Anju Sweets. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
