@@ -5,271 +5,381 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anju Sweets</title>
 
-<style>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
+<style>
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,sans-serif;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
-background:#fff8f0;
-color:#333;
+background:#fff8ef;
+color:#222;
 }
 
 header{
-background:#d62828;
-padding:18px 8%;
+background:#8b0000;
+padding:15px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
 display:flex;
 justify-content:space-between;
 align-items:center;
-color:white;
-position:sticky;
-top:0;
 }
 
-header h1{
-font-size:32px;
+.logo{
+font-size:28px;
+font-weight:800;
+color:#ffd700;
 }
 
-nav a{
-color:white;
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
 text-decoration:none;
-margin-left:20px;
-font-weight:bold;
+color:white;
+font-weight:500;
 }
 
 .hero{
 height:90vh;
-background:url('https://images.unsplash.com/photo-1519864600265-abb23847ef2c?q=80&w=1400&auto=format&fit=crop') center/cover;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
 display:flex;
 justify-content:center;
 align-items:center;
 text-align:center;
+color:white;
 padding:20px;
 }
 
-.hero-content{
-background:rgba(0,0,0,0.55);
-padding:40px;
-border-radius:15px;
-color:white;
-max-width:700px;
-}
-
-.hero h2{
-font-size:52px;
+.hero h1{
+font-size:60px;
 margin-bottom:15px;
 }
 
+.hero span{
+color:#ffd700;
+}
+
 .hero p{
-font-size:22px;
+font-size:20px;
+max-width:700px;
+margin:auto;
 margin-bottom:25px;
 }
 
 .btn{
 display:inline-block;
-padding:14px 30px;
-background:#ffb703;
-color:black;
+padding:14px 32px;
+background:#ffd700;
+color:#000;
 text-decoration:none;
-border-radius:10px;
-font-weight:bold;
-transition:0.3s;
-}
-
-.btn:hover{
-transform:scale(1.05);
-}
-
-.section{
-padding:70px 8%;
+border-radius:50px;
+font-weight:700;
 }
 
 .section-title{
 text-align:center;
-font-size:38px;
-margin-bottom:40px;
-color:#d62828;
+font-size:40px;
+margin-bottom:50px;
+color:#8b0000;
 }
 
 .products{
+padding:80px 8%;
+}
+
+.cards{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
 gap:25px;
 }
 
 .card{
 background:white;
-border-radius:15px;
+border-radius:20px;
 overflow:hidden;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
-transition:0.3s;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.3s;
 }
 
 .card:hover{
-transform:translateY(-8px);
+transform:translateY(-10px);
 }
 
 .card img{
 width:100%;
-height:250px;
+height:220px;
 object-fit:cover;
 }
 
-.card h3{
-padding:18px;
+.card-content{
+padding:20px;
 text-align:center;
-font-size:24px;
+}
+
+.card-content h3{
+margin-bottom:10px;
+}
+
+.card-content p{
+color:#666;
 }
 
 .about{
+padding:80px 10%;
+background:white;
 text-align:center;
-font-size:19px;
-line-height:1.8;
+}
+
+.about p{
 max-width:900px;
 margin:auto;
+line-height:1.8;
+}
+
+.offer{
+background:#8b0000;
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+
+.offer h2{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.reviews{
+padding:80px 8%;
+}
+
+.review-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.gallery{
+padding:80px 8%;
+background:white;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery-grid img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
 }
 
 .contact{
+padding:80px 8%;
 text-align:center;
 }
 
 .contact p{
-font-size:19px;
-margin:12px 0;
+margin:10px 0;
+font-size:18px;
 }
 
 footer{
-background:#222;
+background:#111;
 color:white;
 text-align:center;
 padding:20px;
-margin-top:40px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:32px;
+text-decoration:none;
+color:white;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
 }
 
 @media(max-width:768px){
 
-header{
-flex-direction:column;
-}
-
 nav{
-margin-top:10px;
+flex-direction:column;
+gap:10px;
 }
 
-.hero h2{
-font-size:36px;
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
 }
 
-.hero p{
-font-size:18px;
+.hero h1{
+font-size:40px;
 }
 
+.section-title{
+font-size:30px;
 }
-
+}
 </style>
 </head>
-
 <body>
 
 <header>
-
-<h1>Anju Sweets</h1>
-
 <nav>
-<a href="#">Home</a>
-<a href="#">Sweets</a>
-<a href="#">About</a>
-<a href="#">Contact</a>
-</nav>
+<div class="logo">Anju Sweets</div>
 
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#products">Sweets</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
 </header>
 
-<section class="hero">
-
-<div class="hero-content">
-
-<h2>Fresh Indian Sweets & Snacks</h2>
-
-<p>Traditional Mithai, Samosa & Snacks Made With Love ❤️</p>
-
-<a href="https://wa.me/919899741746" class="btn">
-Order On WhatsApp
-</a>
-
+<section class="hero" id="home">
+<div>
+<h1>Welcome To <span>Anju Sweets</span></h1>
+<p>Fresh, Delicious and Traditional Indian Sweets Made With Love & Premium Ingredients.</p>
+<a href="#products" class="btn">Explore Sweets</a>
 </div>
-
 </section>
 
-<section class="section">
+<section class="products" id="products">
+<h2 class="section-title">Best Selling Sweets</h2>
 
-<h2 class="section-title">Our Special Sweets</h2>
-
-<div class="products">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?q=80&w=1200&auto=format&fit=crop">
-<h3>Gulab Jamun</h3>
-</div>
+<div class="cards">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1633945274309-2c16c9682a8b?q=80&w=1200&auto=format&fit=crop">
-<h3>Rasgulla</h3>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1605197161474-5e72f9c3f9b7?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
 <h3>Kaju Katli</h3>
+<p>Premium cashew sweet loved by everyone.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Gulab Jamun</h3>
+<p>Soft, juicy and delicious traditional sweet.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Rasgulla</h3>
+<p>Fresh Bengali style rasgulla.</p>
+</div>
 </div>
 
 </div>
-
 </section>
 
-<section class="section about">
-
+<section class="about" id="about">
 <h2 class="section-title">About Us</h2>
-
 <p>
-Anju Sweets is known for delicious Indian sweets,
-fresh samosas and quality snacks made with premium ingredients.
-We serve happiness with every bite and maintain traditional taste
-with modern quality standards.
+Anju Sweets has been serving delicious traditional sweets with premium quality ingredients.
+We believe in taste, freshness and customer satisfaction.
 </p>
-
 </section>
 
-<section class="section contact">
+<section class="offer">
+<h2>Festival Special Offer</h2>
+<p>Get up to 15% OFF on Bulk Orders.</p>
+</section>
 
-<h2 class="section-title">Contact Us</h2>
+<section class="reviews">
+<h2 class="section-title">Customer Reviews</h2>
 
-<p>📍 E-254/1, Near Indira Park, Block F, Shastri Nagar, Delhi</p>
+<div class="review-container">
 
-<p>📞 098997 41746</p>
-
-<p>💬 WhatsApp Available</p>
-
+<div class="review">
+★★★★★
 <br><br>
+Best sweet shop. Amazing taste and quality.
+<br><br>
+<b>Rahul Sharma</b>
+</div>
 
-<iframe
-src="https://www.google.com/maps?q=Anju+Sweets+Shastri+Nagar+Delhi&output=embed"
-width="100%"
-height="320"
-style="border:0; border-radius:15px;"
-allowfullscreen=""
-loading="lazy">
-</iframe>
+<div class="review">
+★★★★★
+<br><br>
+Fresh sweets and excellent service.
+<br><br>
+<b>Priya Gupta</b>
+</div>
 
+<div class="review">
+★★★★★
+<br><br>
+Highly recommended for festivals and events.
+<br><br>
+<b>Amit Verma</b>
+</div>
+
+</div>
+</section>
+
+<section class="gallery" id="gallery">
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80">
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title">Contact Us</h2>
+<p>📍 Your Shop Address Here</p>
+<p>📞 +91 XXXXXXXXXX</p>
+<p>✉️ anjusweets@email.com</p>
 </section>
 
 <footer>
-
-<p>© 2026 Anju Sweets. All Rights Reserved.</p>
-
+© 2026 Anju Sweets | All Rights Reserved
 </footer>
+
+<a href="https://wa.me/91XXXXXXXXXX" class="whatsapp">💬</a>
 
 </body>
 </html>
